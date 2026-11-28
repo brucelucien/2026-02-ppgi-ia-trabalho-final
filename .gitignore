@@ -218,4 +218,7 @@ __marimo__/
 # Streamlit
 .streamlit/secrets.toml
 PLN_project/PLN/PLN.ipynb
-dados/*.txt
+
+###### ESPECÍFICAS DO PROJETO DO TRABALHO DE IA #####
+dados/*
+
