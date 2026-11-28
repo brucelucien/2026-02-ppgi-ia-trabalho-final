@@ -25,6 +25,107 @@ nan
 
 ====================
 NOME:
+UF
+
+DESCRIÇÃO:
+código UF
+
+CATEGORIA:
+nan
+
+TIPO:
+Num
+
+TAMANHO:
+8.0
+
+OBSERVAÇÕES:
+nan
+
+====================
+NOME:
+CAPITAL
+
+DESCRIÇÃO:
+indica se é município da capital
+
+CATEGORIA:
+1 - é capital
+0 - não é capital
+
+TIPO:
+Num
+
+TAMANHO:
+8.0
+
+OBSERVAÇÕES:
+nan
+
+====================
+NOME:
+ESTRATO_EXP
+
+DESCRIÇÃO:
+estrato
+
+CATEGORIA:
+nan
+
+TIPO:
+Char
+
+TAMANHO:
+4.0
+
+OBSERVAÇÕES:
+forma chave única
+
+====================
+NOME:
+ESCOLA
+
+DESCRIÇÃO:
+UPA
+
+CATEGORIA:
+nan
+
+TIPO:
+Num
+
+TAMANHO:
+8.0
+
+OBSERVAÇÕES:
+forma chave única
+
+====================
+NOME:
+ANO_TURMA
+
+DESCRIÇÃO:
+ano escolar da turma
+
+CATEGORIA:
+1 - 7º ano / 6ª série
+2 - 8º ano / 7ª série
+3 - 9º ano / 8ª série
+4 - 1ª Série
+5 - 2ª Série
+6 - 3ª Série
+
+TIPO:
+Num
+
+TAMANHO:
+8.0
+
+OBSERVAÇÕES:
+nan
+
+====================
+NOME:
 B01001A
 
 DESCRIÇÃO:
@@ -120,6 +221,58 @@ nan
 
 ====================
 NOME:
+B01026A1
+
+DESCRIÇÃO:
+Quando terminar o Ensino Fundamental, você pretende?
+
+CATEGORIA:
+1 - Somente continuar estudando
+2 - Somente trabalhar
+3 - Continuar estudando e trabalhar
+4 - Seguir outro plano
+5 - Não sei
+-1 - Pulo
+-2 - Abandono
+-9 - Sem resposta
+
+TIPO:
+Num
+
+TAMANHO:
+8.0
+
+OBSERVAÇÕES:
+nan
+
+====================
+NOME:
+B01026A2
+
+DESCRIÇÃO:
+Quando terminar o Ensino Médio, você pretende?
+
+CATEGORIA:
+1 - Somente continuar estudando
+2 - Somente trabalhar
+3 - Continuar estudando e trabalhar
+4 - Seguir outro plano
+5 - Não sei
+-1 - Pulo
+-2 - Abandono
+-9 - Sem resposta
+
+TIPO:
+Num
+
+TAMANHO:
+8.0
+
+OBSERVAÇÕES:
+nan
+
+====================
+NOME:
 B01006
 
 DESCRIÇÃO:
@@ -150,6 +303,36 @@ Você mora com seu pai?
 CATEGORIA:
 1 - Sim
 2 - Não
+-2 - Abandono
+-9 - Sem resposta
+
+TIPO:
+Num
+
+TAMANHO:
+8.0
+
+OBSERVAÇÕES:
+nan
+
+====================
+NOME:
+B01010A
+
+DESCRIÇÃO:
+CONTANDO COM VOCÊ, quantas pessoas moram na sua casa ou apartamento?
+
+CATEGORIA:
+1 - 1 pessoa (moro sozinho)
+2 - 2 pessoas
+3 - 3 pessoas
+4 - 4 pessoas
+5 - 5 pessoas
+6 - 6 pessoas
+7 - 7 pessoas
+8 - 8 pessoas
+9 - 9 pessoas
+10 - 10 pessoas ou mais
 -2 - Abandono
 -9 - Sem resposta
 
@@ -212,6 +395,50 @@ B01016
 
 DESCRIÇÃO:
 Você tem acesso à internet em sua casa?
+
+CATEGORIA:
+1 - Sim
+2 - Não
+-2 - Abandono
+-9 - Sem resposta
+
+TIPO:
+Num
+
+TAMANHO:
+8.0
+
+OBSERVAÇÕES:
+nan
+
+====================
+NOME:
+B01017
+
+DESCRIÇÃO:
+Alguém que mora na sua casa tem carro?
+
+CATEGORIA:
+1 - Sim
+2 - Não
+-2 - Abandono
+-9 - Sem resposta
+
+TIPO:
+Num
+
+TAMANHO:
+8.0
+
+OBSERVAÇÕES:
+nan
+
+====================
+NOME:
+B01018A
+
+DESCRIÇÃO:
+Alguém que mora na sua casa tem motocicleta/moto?
 
 CATEGORIA:
 1 - Sim
@@ -382,6 +609,950 @@ nan
 
 ====================
 NOME:
+B02028
+
+DESCRIÇÃO:
+ONTEM, você tomou refrigerante?
+
+CATEGORIA:
+1 - Sim
+2 - Não
+-2 - Abandono
+-9 - Sem resposta
+
+TIPO:
+Num
+
+TAMANHO:
+8.0
+
+OBSERVAÇÕES:
+nan
+
+====================
+NOME:
+B02029
+
+DESCRIÇÃO:
+ONTEM, você tomou suco de fruta em caixinha ou lata?
+
+CATEGORIA:
+1 - Sim
+2 - Não
+-2 - Abandono
+-9 - Sem resposta
+
+TIPO:
+Num
+
+TAMANHO:
+8.0
+
+OBSERVAÇÕES:
+nan
+
+====================
+NOME:
+B02030A
+
+DESCRIÇÃO:
+ONTEM, você tomou suco em pó (suco de pozinho)?
+
+CATEGORIA:
+1 - Sim
+2 - Não
+-2 - Abandono
+-9 - Sem resposta
+
+TIPO:
+Num
+
+TAMANHO:
+8.0
+
+OBSERVAÇÕES:
+nan
+
+====================
+NOME:
+B02031
+
+DESCRIÇÃO:
+ONTEM, você tomou bebida achocolatada?
+
+CATEGORIA:
+1 - Sim
+2 - Não
+-2 - Abandono
+-9 - Sem resposta
+
+TIPO:
+Num
+
+TAMANHO:
+8.0
+
+OBSERVAÇÕES:
+nan
+
+====================
+NOME:
+B02032
+
+DESCRIÇÃO:
+ONTEM, você tomou iogurte com sabor?
+
+CATEGORIA:
+1 - Sim
+2 - Não
+-2 - Abandono
+-9 - Sem resposta
+
+TIPO:
+Num
+
+TAMANHO:
+8.0
+
+OBSERVAÇÕES:
+nan
+
+====================
+NOME:
+B02043
+
+DESCRIÇÃO:
+ONTEM, você bebeu água?
+
+CATEGORIA:
+1 - Sim
+2 - Não
+3 - Não sei / não lembro
+-2 - Abandono
+-9 - Sem resposta
+
+TIPO:
+Num
+
+TAMANHO:
+8.0
+
+OBSERVAÇÕES:
+nan
+
+====================
+NOME:
+B02044
+
+DESCRIÇÃO:
+ONTEM, quantos copos de água você bebeu?
+
+CATEGORIA:
+1 - Menos de 3 copos
+2 - De 4 a 6 copos
+3 - Mais de 6 copos
+-1 - Pulo
+-9 - Sem resposta
+
+TIPO:
+Num
+
+TAMANHO:
+8.0
+
+OBSERVAÇÕES:
+nan
+
+====================
+NOME:
+B02045
+
+DESCRIÇÃO:
+ONTEM, você comeu abóbora, cenoura, batata-doce ou quiabo/caruru?
+
+CATEGORIA:
+1 - Sim
+2 - Não
+-2 - Abandono
+-9 - Sem resposta
+
+TIPO:
+Num
+
+TAMANHO:
+8.0
+
+OBSERVAÇÕES:
+nan
+
+====================
+NOME:
+B02033
+
+DESCRIÇÃO:
+ONTEM, você comeu salgadinho de pacote (chips) ou biscoito/bolacha salgado?
+
+CATEGORIA:
+1 - Sim
+2 - Não
+-2 - Abandono
+-9 - Sem resposta
+
+TIPO:
+Num
+
+TAMANHO:
+8.0
+
+OBSERVAÇÕES:
+nan
+
+====================
+NOME:
+B02046
+
+DESCRIÇÃO:
+ONTEM, você comeu arroz, macarrão, cuscuz de milho ou milho verde?
+
+CATEGORIA:
+1 - Sim
+2 - Não
+-2 - Abandono
+-9 - Sem resposta
+
+TIPO:
+Num
+
+TAMANHO:
+8.0
+
+OBSERVAÇÕES:
+nan
+
+====================
+NOME:
+B02040
+
+DESCRIÇÃO:
+ONTEM, você comeu macarrão instantâneo (miojo), sopa de pacote, lasanha congelada ou outro prato pronto comprado congelado?
+
+CATEGORIA:
+1 - Sim
+2 - Não
+-2 - Abandono
+-9 - Sem resposta
+
+TIPO:
+Num
+
+TAMANHO:
+8.0
+
+OBSERVAÇÕES:
+nan
+
+====================
+NOME:
+B02047
+
+DESCRIÇÃO:
+ONTEM, você comeu mamão, manga ou pequi?
+
+CATEGORIA:
+1 - Sim
+2 - Não
+-2 - Abandono
+-9 - Sem resposta
+
+TIPO:
+Num
+
+TAMANHO:
+8.0
+
+OBSERVAÇÕES:
+nan
+
+====================
+NOME:
+B02048
+
+DESCRIÇÃO:
+ONTEM, você comeu balas, confeitos, chicletes ou pirulitos?
+
+CATEGORIA:
+1 - Sim
+2 - Não
+-2 - Abandono
+-9 - Sem resposta
+
+TIPO:
+Num
+
+TAMANHO:
+8.0
+
+OBSERVAÇÕES:
+nan
+
+====================
+NOME:
+B02049
+
+DESCRIÇÃO:
+ONTEM, você comeu laranja, banana, maçã ou abacaxi?
+
+CATEGORIA:
+1 - Sim
+2 - Não
+-2 - Abandono
+-9 - Sem resposta
+
+TIPO:
+Num
+
+TAMANHO:
+8.0
+
+OBSERVAÇÕES:
+nan
+
+====================
+NOME:
+B02035
+
+DESCRIÇÃO:
+ONTEM, você comeu chocolate, sorvete, gelatina, flan ou outra sobremesa industrializada?
+
+CATEGORIA:
+1 - Sim
+2 - Não
+-2 - Abandono
+-9 - Sem resposta
+
+TIPO:
+Num
+
+TAMANHO:
+8.0
+
+OBSERVAÇÕES:
+nan
+
+====================
+NOME:
+B02050
+
+DESCRIÇÃO:
+ONTEM, você comeu amendoim, castanha-de-caju ou castanha do Brasil ou do Pará?
+
+CATEGORIA:
+1 - Sim
+2 - Não
+-2 - Abandono
+-9 - Sem resposta
+
+TIPO:
+Num
+
+TAMANHO:
+8.0
+
+OBSERVAÇÕES:
+nan
+
+====================
+NOME:
+B02034
+
+DESCRIÇÃO:
+ONTEM, você comeu biscoito ou bolacha doce, biscoito recheado ou bolinho de pacote?
+
+CATEGORIA:
+1 - Sim
+2 - Não
+-2 - Abandono
+-9 - Sem resposta
+
+TIPO:
+Num
+
+TAMANHO:
+8.0
+
+OBSERVAÇÕES:
+nan
+
+====================
+NOME:
+B02051
+
+DESCRIÇÃO:
+ONTEM, você comeu alface, couve, brócolis, agrião ou espinafre?
+
+CATEGORIA:
+1 - Sim
+2 - Não
+-2 - Abandono
+-9 - Sem resposta
+
+TIPO:
+Num
+
+TAMANHO:
+8.0
+
+OBSERVAÇÕES:
+nan
+
+====================
+NOME:
+B02052
+
+DESCRIÇÃO:
+ONTEM, você comeu tomate, pepino, abobrinha, berinjela, chuchu ou beterraba?
+
+CATEGORIA:
+1 - Sim
+2 - Não
+-2 - Abandono
+-9 - Sem resposta
+
+TIPO:
+Num
+
+TAMANHO:
+8.0
+
+OBSERVAÇÕES:
+nan
+
+====================
+NOME:
+B02053
+
+DESCRIÇÃO:
+ONTEM, você comeu batata comum, mandioca, cará ou inhame?
+
+CATEGORIA:
+1 - Sim
+2 - Não
+-2 - Abandono
+-9 - Sem resposta
+
+TIPO:
+Num
+
+TAMANHO:
+8.0
+
+OBSERVAÇÕES:
+nan
+
+====================
+NOME:
+B02054
+
+DESCRIÇÃO:
+ONTEM, você comeu feijão, ervilha, lentilha ou grão de bico?
+
+CATEGORIA:
+1 - Sim
+2 - Não
+-2 - Abandono
+-9 - Sem resposta
+
+TIPO:
+Num
+
+TAMANHO:
+8.0
+
+OBSERVAÇÕES:
+nan
+
+====================
+NOME:
+B02036
+
+DESCRIÇÃO:
+ONTEM, você comeu salsicha, linguiça, mortadela ou presunto?
+
+CATEGORIA:
+1 - Sim
+2 - Não
+-2 - Abandono
+-9 - Sem resposta
+
+TIPO:
+Num
+
+TAMANHO:
+8.0
+
+OBSERVAÇÕES:
+nan
+
+====================
+NOME:
+B02055
+
+DESCRIÇÃO:
+ONTEM, você comeu carne de boi, porco, frango ou peixe? (Não considerar salsicha ou linguiça)
+
+CATEGORIA:
+1 - Sim
+2 - Não
+-2 - Abandono
+-9 - Sem resposta
+
+TIPO:
+Num
+
+TAMANHO:
+8.0
+
+OBSERVAÇÕES:
+nan
+
+====================
+NOME:
+B02056
+
+DESCRIÇÃO:
+ONTEM, você comeu ovo frito, cozido ou mexido?
+
+CATEGORIA:
+1 - Sim
+2 - Não
+-2 - Abandono
+-9 - Sem resposta
+
+TIPO:
+Num
+
+TAMANHO:
+8.0
+
+OBSERVAÇÕES:
+nan
+
+====================
+NOME:
+B02037
+
+DESCRIÇÃO:
+ONTEM, você comeu pão de forma, pão de cachorro-quente ou pão de hambúrguer?
+
+CATEGORIA:
+1 - Sim
+2 - Não
+-2 - Abandono
+-9 - Sem resposta
+
+TIPO:
+Num
+
+TAMANHO:
+8.0
+
+OBSERVAÇÕES:
+nan
+
+====================
+NOME:
+B02038A
+
+DESCRIÇÃO:
+ONTEM, você comeu margarina? (Não considerar manteiga)
+
+CATEGORIA:
+1 - Sim
+2 - Não
+-2 - Abandono
+-9 - Sem resposta
+
+TIPO:
+Num
+
+TAMANHO:
+8.0
+
+OBSERVAÇÕES:
+nan
+
+====================
+NOME:
+B02039
+
+DESCRIÇÃO:
+ONTEM, você comeu maionese, ketchup ou outros molhos industrializados?
+
+CATEGORIA:
+1 - Sim
+2 - Não
+-2 - Abandono
+-9 - Sem resposta
+
+TIPO:
+Num
+
+TAMANHO:
+8.0
+
+OBSERVAÇÕES:
+nan
+
+====================
+NOME:
+B02021B
+
+DESCRIÇÃO:
+Sua escola oferece comida/merenda para a sua turma? (Não considerar comida comprada na cantina)
+
+CATEGORIA:
+1 - Sim
+2 - Não
+3 - Não sei
+-2 - Abandono
+-9 - Sem resposta
+
+TIPO:
+Num
+
+TAMANHO:
+8.0
+
+OBSERVAÇÕES:
+nan
+
+====================
+NOME:
+B02020B
+
+DESCRIÇÃO:
+Você costuma comer a comida/merenda oferecida pela escola? (Não considerar comida comprada na cantina)
+
+CATEGORIA:
+1 - Sim, todos os dias
+2 - Sim, 3 a 4 dias por semana
+3 - Sim, 1 a 2 dias por semana
+4 - Raramente
+5 - Não
+-1 - Pulo
+-2 - Abandono
+-9 - Sem resposta
+
+TIPO:
+Num
+
+TAMANHO:
+8.0
+
+OBSERVAÇÕES:
+nan
+
+====================
+NOME:
+B02057
+
+DESCRIÇÃO:
+Tem cantina dentro da sua escola?
+
+CATEGORIA:
+1 - Sim
+2 - Não
+3 - Não sei
+-2 - Abandono
+-9 - Sem resposta
+
+TIPO:
+Num
+
+TAMANHO:
+8.0
+
+OBSERVAÇÕES:
+nan
+
+====================
+NOME:
+B02058
+
+DESCRIÇÃO:
+Tem vendedores de rua (camelô ou ambulante) na porta ou ao redor da sua escola?
+
+CATEGORIA:
+1 - Sim
+2 - Não
+3 - Não sei
+-2 - Abandono
+-9 - Sem resposta
+
+TIPO:
+Num
+
+TAMANHO:
+8.0
+
+OBSERVAÇÕES:
+nan
+
+====================
+NOME:
+B02042A
+
+DESCRIÇÃO:
+Você costuma comprar alimentos ou bebidas de vendedores de rua (camelô ou ambulante) na porta ou ao redor da sua escola? (Não considerar a compra de água)
+
+CATEGORIA:
+1 - Sim, todos os dias
+2 - Sim, 3 a 4 dias por semana
+3 - Sim, 1 a 2 dias por semana
+4 - Raramente
+5 - Não costumo comprar alimentos ou bebidas de vendedores de rua
+-1 - Pulo
+-2 - Abandono
+-9 - Sem resposta
+
+TIPO:
+Num
+
+TAMANHO:
+8.0
+
+OBSERVAÇÕES:
+nan
+
+====================
+NOME:
+B03001A1
+
+DESCRIÇÃO:
+NOS ÚLTIMOS 7 DIAS, em quantos dias você FOI a pé ou de bicicleta para a escola?
+
+CATEGORIA:
+1 - Nenhum dia nos últimos 7 dias
+2 - 1 dia
+3 - 2 dias
+4 - 3 dias
+5 - 4 dias
+6 - 5 dias
+7 - 5 dias mais sábado
+8 - 5 dias mais sábado e domingo
+-2 - Abandono
+-9 - Sem resposta
+
+TIPO:
+Num
+
+TAMANHO:
+8.0
+
+OBSERVAÇÕES:
+nan
+
+====================
+NOME:
+B03002B1
+
+DESCRIÇÃO:
+Quando você VAI para a escola a pé ou de bicicleta, quanto tempo você gasta?
+
+CATEGORIA:
+1 - Menos de 10 minutos por dia
+2 - De 10 até 19 minutos por dia
+3 - De 20 até 29 minutos por dia
+4 - De 30 até 39 minutos por dia
+5 - De 40 até 49 minutos por dia
+6 - De 50 até 59 minutos por dia
+7 - 1 hora ou mais por dia
+-1 - Pulo
+-2 - Abandono
+-9 - Sem resposta
+
+TIPO:
+Num
+
+TAMANHO:
+8.0
+
+OBSERVAÇÕES:
+nan
+
+====================
+NOME:
+B03001A2
+
+DESCRIÇÃO:
+NOS ÚLTIMOS 7 DIAS, em quantos dias você VOLTOU a pé ou de bicicleta da escola?
+
+CATEGORIA:
+1 - Nenhum dia nos últimos 7 dias
+2 - 1 dia
+3 - 2 dias
+4 - 3 dias
+5 - 4 dias
+6 - 5 dias
+7 - 5 dias mais sábado
+8 - 5 dias mais sábado e domingo
+-2 - Abandono
+-9 - Sem resposta
+
+TIPO:
+Num
+
+TAMANHO:
+8.0
+
+OBSERVAÇÕES:
+nan
+
+====================
+NOME:
+B03002B2
+
+DESCRIÇÃO:
+Quando você VOLTA da escola a pé ou de bicicleta, quanto tempo você gasta?
+
+CATEGORIA:
+1 - Menos de 10 minutos por dia
+2 - De 10 até 19 minutos por dia
+3 - De 20 até 29 minutos por dia
+4 - De 30 até 39 minutos por dia
+5 - De 40 até 49 minutos por dia
+6 - De 50 até 59 minutos por dia
+7 - 1 hora ou mais por dia
+-1 - Pulo
+-2 - Abandono
+-9 - Sem resposta
+
+TIPO:
+Num
+
+TAMANHO:
+8.0
+
+OBSERVAÇÕES:
+nan
+
+====================
+NOME:
+B03003B
+
+DESCRIÇÃO:
+NOS ÚLTIMOS 7 DIAS, quantos dias você TEVE aulas de educação física na escola? Não considere o tempo em atividades teóricas em sala de aula.
+
+CATEGORIA:
+1 - Nenhum dia nos últimos 7 dias
+2 - 1 dia
+3 - 2 dias
+4 - 3 dias
+5 - 4 dias
+6 - 5 dias
+7 - 5 dias mais sábado
+8 - 5 dias mais sábado e domingo
+-2 - Abandono
+-9 - Sem resposta
+
+TIPO:
+Num
+
+TAMANHO:
+8.0
+
+OBSERVAÇÕES:
+nan
+
+====================
+NOME:
+B03005C
+
+DESCRIÇÃO:
+Quanto tempo por dia você FEZ atividade física ou praticou esporte durante as aulas de educação física na escola? Não considere o tempo gasto em atividades teóricas em sala de aula.
+
+CATEGORIA:
+1 - Não fiz atividade física na aula de educação física na escola nos últimos 7 dias.
+2 - Menos de 10 minutos por dia
+3 - De 10 até 19 minutos por dia
+4 - De 20 até 29 minutos por dia
+5 - De 30 até 39 minutos por dia
+6 - De 40 até 49 minutos por dia
+7 - De 50 até 59 minutos por dia
+8 - De 1 hora até 1 hora e 19 minutos por dia
+9 - 1 hora e 20 minutos ou mais por dia
+-1 - Pulo
+-2 - Abandono
+-9 - Sem resposta
+
+TIPO:
+Num
+
+TAMANHO:
+8.0
+
+OBSERVAÇÕES:
+nan
+
+====================
+NOME:
+B03006B
+
+DESCRIÇÃO:
+NOS ÚLTIMOS 7 DIAS, sem contar as aulas de educação física da escola, em quantos dias você praticou alguma atividade física?
+
+CATEGORIA:
+1 - Nenhum dia nos últimos 7 dias
+2 - 1 dia
+3 - 2 dias
+4 - 3 dias
+5 - 4 dias
+6 - 5 dias
+7 - 5 dias mais sábado
+8 - 5 dias mais sábado e domingo
+-2 - Abandono
+-9 - Sem resposta
+
+TIPO:
+Num
+
+TAMANHO:
+8.0
+
+OBSERVAÇÕES:
+nan
+
+====================
+NOME:
+B03007B
+
+DESCRIÇÃO:
+Quanto tempo por dia duraram essas atividades que você fez?
+
+CATEGORIA:
+1 - Menos de 10 minutos por dia
+2 - De 10 até 19 minutos por dia
+3 - De 20 até 29 minutos por dia
+4 - De 30 até 39 minutos por dia
+5 - De 40 até 49 minutos por dia
+6 - De 50 até 59 minutos por dia
+7 - De 1 hora até 1 hora e 19 minutos por dia
+8 - 1 hora e 20 minutos ou mais por dia
+-1 - Pulo
+-2 - Abandono
+-9 - Sem resposta
+
+TIPO:
+Num
+
+TAMANHO:
+8.0
+
+OBSERVAÇÕES:
+nan
+
+====================
+NOME:
 B03009C
 
 DESCRIÇÃO:
@@ -510,6 +1681,59 @@ CATEGORIA:
 5 - 10 a 19 dias
 6 - 20 a 29 dias
 7 - Todos os dias
+-2 - Abandono
+-9 - Sem resposta
+
+TIPO:
+Num
+
+TAMANHO:
+8.0
+
+OBSERVAÇÕES:
+nan
+
+====================
+NOME:
+B04009B
+
+DESCRIÇÃO:
+NOS ÚLTIMOS 30 DIAS, na maioria das vezes, como você conseguiu seus próprios cigarros?
+
+CATEGORIA:
+1 - Comprei numa loja, bar, botequim, padaria ou banca de jornal
+2 - Comprei de um vendedor de rua (camelô ou ambulante)
+3 - Dei dinheiro para alguém comprar para mim
+4 - Pedi a alguém
+5 - Peguei escondido em casa
+6 - Uma pessoa mais velha me deu
+7 - Comprei pela internet (aplicativos ou sites)
+8 - Consegui de outro modo
+-1 - Pulo
+-2 - Abandono
+-9 - Sem resposta
+
+TIPO:
+Num
+
+TAMANHO:
+8.0
+
+OBSERVAÇÕES:
+nan
+
+====================
+NOME:
+B04010
+
+DESCRIÇÃO:
+NOS ÚLTIMOS 30 DIAS, alguém se recusou a lhe vender cigarros por causa de sua idade?
+
+CATEGORIA:
+1 - Não tentei comprar cigarros nos últimos 30 dias
+2 - Sim, alguém se recusou a me vender cigarros por causa de minha idade
+3 - Não, minha idade não me impediu de comprar cigarros
+-1 - Pulo
 -2 - Abandono
 -9 - Sem resposta
 
@@ -779,6 +2003,55 @@ nan
 
 ====================
 NOME:
+B04005A
+
+DESCRIÇÃO:
+NOS ÚLTIMOS 7 DIAS, em quantos dias pessoas fumaram em sua presença na sua casa?
+
+CATEGORIA:
+1 - Nenhum dia nos últimos 7 dias
+2 - 1 ou 2 dias
+3 - 3 ou 4 dias
+4 - 5 ou 6 dias
+5 - Todos os dias
+-1 - Pulo
+-2 - Abandono
+-9 - Sem resposta
+
+TIPO:
+Num
+
+TAMANHO:
+8.0
+
+OBSERVAÇÕES:
+nan
+
+====================
+NOME:
+B04016
+
+DESCRIÇÃO:
+NOS ÚLTIMOS 30 DIAS, algum dos seus amigos fumou na sua presença?
+
+CATEGORIA:
+1 - Sim
+2 - Não
+-1 - Pulo
+-2 - Abandono
+-9 - Sem resposta
+
+TIPO:
+Num
+
+TAMANHO:
+8.0
+
+OBSERVAÇÕES:
+nan
+
+====================
+NOME:
 B05002A
 
 DESCRIÇÃO:
@@ -941,6 +2214,36 @@ nan
 
 ====================
 NOME:
+B05006C
+
+DESCRIÇÃO:
+NOS ÚLTIMOS 30 DIAS, na maioria das vezes, como você conseguiu a bebida que tomou?
+
+CATEGORIA:
+1 - Comprei na loja, mercado, bar, botequim ou padaria 
+2 - Comprei de um vendedor de rua (camelô ou ambulante)
+3 - Dei dinheiro a alguém que comprou para mim
+4 - Consegui com meus amigos
+5 - Peguei escondido em casa
+6 - Consegui com meus pais
+7 - Consegui com outra pessoa da família
+8 - Em uma festa
+9 - Consegui de outro modo
+-1 - Pulo
+-2 - Abandono
+-9 - Sem resposta
+
+TIPO:
+Num
+
+TAMANHO:
+8.0
+
+OBSERVAÇÕES:
+nan
+
+====================
+NOME:
 B05011
 
 DESCRIÇÃO:
@@ -952,6 +2255,29 @@ CATEGORIA:
 3 - Só minha mãe ou responsável do sexo feminino
 4 - Os dois (ambos) 
 5 - Não sei
+-1 - Pulo
+-2 - Abandono
+-9 - Sem resposta
+
+TIPO:
+Num
+
+TAMANHO:
+8.0
+
+OBSERVAÇÕES:
+nan
+
+====================
+NOME:
+B05010A
+
+DESCRIÇÃO:
+NOS ÚLTIMOS 30 DIAS, algum dos seus amigos bebeu alguma bebida alcoólica na sua presença?
+
+CATEGORIA:
+1 - Sim
+2 - Não
 -1 - Pulo
 -2 - Abandono
 -9 - Sem resposta
@@ -2033,6 +3359,839 @@ nan
 
 ====================
 NOME:
+B08001
+
+DESCRIÇÃO:
+Você já teve relação sexual (transou) alguma vez?
+
+CATEGORIA:
+1 - Sim
+2 - Não
+-1 - Pulo
+-2 - Abandono
+-9 - Sem resposta
+
+TIPO:
+Num
+
+TAMANHO:
+8.0
+
+OBSERVAÇÕES:
+nan
+
+====================
+NOME:
+B08002
+
+DESCRIÇÃO:
+Que idade você tinha quando teve relação sexual (transou) pela primeira vez?
+
+CATEGORIA:
+9 - 9 anos ou menos
+10 - 10 anos
+11 - 11 anos
+12 - 12 anos
+13 - 13 anos
+14 - 14 anos
+15 - 15 anos
+16 - 16 anos
+17 - 17 anos 
+18 - 18 anos ou mais
+-1 - Pulo
+-2 - Abandono
+-9 - Sem resposta
+
+TIPO:
+Num
+
+TAMANHO:
+8.0
+
+OBSERVAÇÕES:
+nan
+
+====================
+NOME:
+B08011A
+
+DESCRIÇÃO:
+Você ou seu(sua) parceiro(a) usou camisinha (preservativo) NA PRIMEIRA RELAÇÃO SEXUAL?
+
+CATEGORIA:
+1 - Sim
+2 - Não
+-1 - Pulo
+-2 - Abandono
+-9 - Sem resposta
+
+TIPO:
+Num
+
+TAMANHO:
+8.0
+
+OBSERVAÇÕES:
+nan
+
+====================
+NOME:
+B08006A
+
+DESCRIÇÃO:
+NA ÚLTIMA VEZ que você teve relação sexual (transou), você ou seu(sua) parceiro(a) usou camisinha (preservativo)?
+
+CATEGORIA:
+1 - Sim
+2 - Não
+-1 - Pulo
+-2 - Abandono
+-9 - Sem resposta
+
+TIPO:
+Num
+
+TAMANHO:
+8.0
+
+OBSERVAÇÕES:
+nan
+
+====================
+NOME:
+B08014
+
+DESCRIÇÃO:
+Nesta última vez que você teve relação sexual (transou), como você conseguiu a camisinha (preservativo)?
+
+CATEGORIA:
+1 - No serviço de saúde
+2 - Na escola
+3 - Com um(a) amigo(a) ou colega
+4 - Com mãe, pai ou responsável
+5 - Comprei em farmácia, mercado ou loja
+6 - Com o(a) parceiro(a) sexual
+7 - Com outra pessoa ou de outro modo
+-1 - Pulo
+-2 - Abandono
+-9 - Sem resposta
+
+TIPO:
+Num
+
+TAMANHO:
+8.0
+
+OBSERVAÇÕES:
+nan
+
+====================
+NOME:
+B08007
+
+DESCRIÇÃO:
+NA ÚLTIMA VEZ que você teve relação sexual (transou), você ou seu(sua) parceiro(a) usou algum outro método para evitar a gravidez que não seja camisinha (preservativo)?
+
+CATEGORIA:
+1 - Sim
+2 - Não
+3 - Não sei
+-1 - Pulo
+-2 - Abandono
+-9 - Sem resposta
+
+TIPO:
+Num
+
+TAMANHO:
+8.0
+
+OBSERVAÇÕES:
+nan
+
+====================
+NOME:
+B08012B
+
+DESCRIÇÃO:
+Nesta última vez que você teve relação sexual (transou), qual outro método você ou seu(sua) parceiro(a) usou para evitar gravidez?
+
+CATEGORIA:
+1 - Pílula anticoncepcional 
+2 - Injetável
+3 - Implante
+4 - Diafragma
+5 - DIU
+6 - Adesivo anticoncepcional
+7 - Pílula do dia seguinte (contracepção de emergência)
+8 - Tabelinha
+9 - Coito interrompido
+10 - Outro
+11 - Não sei
+-1 - Pulo
+-2 - Abandono
+-9 - Sem resposta
+
+TIPO:
+Num
+
+TAMANHO:
+8.0
+
+OBSERVAÇÕES:
+nan
+
+====================
+NOME:
+B08015
+
+DESCRIÇÃO:
+Alguma vez na vida, você ou sua parceira já usou pílula do dia seguinte (contracepção de emergência)?
+
+CATEGORIA:
+1 - Sim
+2 - Não
+3 - Não sei
+-1 - Pulo
+-2 - Abandono
+-9 - Sem resposta
+
+TIPO:
+Num
+
+TAMANHO:
+8.0
+
+OBSERVAÇÕES:
+nan
+
+====================
+NOME:
+B08016
+
+DESCRIÇÃO:
+NA ÚLTIMA VEZ que você ou sua parceira usou pílula do dia seguinte (contracepção de emergência) como conseguiu?
+
+CATEGORIA:
+1 - No serviço de saúde
+2 - Com um(a) amigo(a) ou colega
+3 - Com mãe, pai ou responsável
+4 - Comprei em farmácia
+5 - Com o(a) parceiro(a) sexual
+6 - Com outra pessoa ou de outro modo
+-1 - Pulo
+-2 - Abandono
+-9 - Sem resposta
+
+TIPO:
+Num
+
+TAMANHO:
+8.0
+
+OBSERVAÇÕES:
+nan
+
+====================
+NOME:
+B08013A
+
+DESCRIÇÃO:
+Alguma vez na vida você engravidou, mesmo que a gravidez não tenha chegado ao fim?
+
+CATEGORIA:
+1 - Sim
+2 - Não
+-1 - Pulo
+-2 - Abandono
+-9 - Sem resposta
+
+TIPO:
+Num
+
+TAMANHO:
+8.0
+
+OBSERVAÇÕES:
+nan
+
+====================
+NOME:
+B08008A
+
+DESCRIÇÃO:
+Na escola, você já recebeu orientação sobre prevenção de gravidez?
+
+CATEGORIA:
+1 - Sim
+2 - Não
+-1 - Pulo
+-2 - Abandono
+-9 - Sem resposta
+
+TIPO:
+Num
+
+TAMANHO:
+8.0
+
+OBSERVAÇÕES:
+nan
+
+====================
+NOME:
+B08009A
+
+DESCRIÇÃO:
+Na escola, você já recebeu orientação sobre prevenção de HIV/AIDS ou outras Doenças/Infecções Sexualmente Transmissíveis?
+
+CATEGORIA:
+1 - Sim
+2 - Não
+-1 - Pulo
+-2 - Abandono
+-9 - Sem resposta
+
+TIPO:
+Num
+
+TAMANHO:
+8.0
+
+OBSERVAÇÕES:
+nan
+
+====================
+NOME:
+B08010A
+
+DESCRIÇÃO:
+Na escola, você já recebeu orientação sobre como conseguir camisinha (preservativo) gratuitamente?
+
+CATEGORIA:
+1 - Sim
+2 - Não
+-1 - Pulo
+-2 - Abandono
+-9 - Sem resposta
+
+TIPO:
+Num
+
+TAMANHO:
+8.0
+
+OBSERVAÇÕES:
+nan
+
+====================
+NOME:
+B10007
+
+DESCRIÇÃO:
+Quantas vezes por dia você lava suas mãos com sabão ou sabonete?
+
+CATEGORIA:
+1 - Nenhuma vez ao dia
+2 - 1 vez por dia
+3 - 2 vezes por dia
+4 - 3 vezes por dia
+5 - 4 ou mais vezes por dia
+-2 - Abandono
+-9 - Sem resposta
+
+TIPO:
+Num
+
+TAMANHO:
+8.0
+
+OBSERVAÇÕES:
+nan
+
+====================
+NOME:
+B10008
+
+DESCRIÇÃO:
+Quantas vezes por dia você higieniza suas mãos utilizando álcool?
+
+CATEGORIA:
+1 - Nenhuma vez ao dia
+2 - 1 vez por dia
+3 - 2 vezes por dia
+4 - 3 vezes por dia
+5 - 4 ou mais vezes por dia
+-2 - Abandono
+-9 - Sem resposta
+
+TIPO:
+Num
+
+TAMANHO:
+8.0
+
+OBSERVAÇÕES:
+nan
+
+====================
+NOME:
+B10001B
+
+DESCRIÇÃO:
+Quantas vezes por dia você escova os dentes?
+
+CATEGORIA:
+1 - Não escovo os dentes todos os dias
+2 - 1 vez por dia
+3 - 2 vezes por dia
+4 - 3 vezes por dia
+5 - 4 ou mais vezes por dia
+-2 - Abandono
+-9 - Sem resposta
+
+TIPO:
+Num
+
+TAMANHO:
+8.0
+
+OBSERVAÇÕES:
+nan
+
+====================
+NOME:
+B10002
+
+DESCRIÇÃO:
+NOS ÚLTIMOS 6 MESES, você teve dor de dente que não tenha sido causada por uso de aparelho?
+
+CATEGORIA:
+1 - Sim
+2 - Não
+3 - Não sei / não me lembro
+-2 - Abandono
+-9 - Sem resposta
+
+TIPO:
+Num
+
+TAMANHO:
+8.0
+
+OBSERVAÇÕES:
+nan
+
+====================
+NOME:
+B10003
+
+DESCRIÇÃO:
+NOS ÚLTIMOS 12 MESES, quantas vezes você foi ao dentista?
+
+CATEGORIA:
+1 - Nenhuma vez nos últimos 12 meses
+2 - 1 vez
+3 - 2 vezes
+4 - 3 ou mais vezes
+-2 - Abandono
+-9 - Sem resposta
+
+TIPO:
+Num
+
+TAMANHO:
+8.0
+
+OBSERVAÇÕES:
+nan
+
+====================
+NOME:
+B1000901
+
+DESCRIÇÃO:
+NOS ÚLTIMOS 12 MESES, qual(is) foi(ram) o(s) motivo(s) de sua ida ao dentista? - Consultas de rotina, limpeza ou profilaxia
+
+CATEGORIA:
+0 - Não
+1 - Sim
+-1 - Pulo
+-2 - Abandono
+-9 - Sem resposta
+
+TIPO:
+Num
+
+TAMANHO:
+8.0
+
+OBSERVAÇÕES:
+nan
+
+====================
+NOME:
+B1000902
+
+DESCRIÇÃO:
+NOS ÚLTIMOS 12 MESES, qual(is) foi(ram) o(s) motivo(s) de sua ida ao dentista? - Sangramento de gengiva
+
+CATEGORIA:
+0 - Não
+1 - Sim
+-1 - Pulo
+-2 - Abandono
+-9 - Sem resposta
+
+TIPO:
+Num
+
+TAMANHO:
+8.0
+
+OBSERVAÇÕES:
+nan
+
+====================
+NOME:
+B1000903
+
+DESCRIÇÃO:
+NOS ÚLTIMOS 12 MESES, qual(is) foi(ram) o(s) motivo(s) de sua ida ao dentista? - Tratamento de cáries ou troca de restaurações
+
+CATEGORIA:
+0 - Não
+1 - Sim
+-1 - Pulo
+-2 - Abandono
+-9 - Sem resposta
+
+TIPO:
+Num
+
+TAMANHO:
+8.0
+
+OBSERVAÇÕES:
+nan
+
+====================
+NOME:
+B1000904
+
+DESCRIÇÃO:
+NOS ÚLTIMOS 12 MESES, qual(is) foi(ram) o(s) motivo(s) de sua ida ao dentista? - Ferida na boca
+
+CATEGORIA:
+0 - Não
+1 - Sim
+-1 - Pulo
+-2 - Abandono
+-9 - Sem resposta
+
+TIPO:
+Num
+
+TAMANHO:
+8.0
+
+OBSERVAÇÕES:
+nan
+
+====================
+NOME:
+B1000905
+
+DESCRIÇÃO:
+NOS ÚLTIMOS 12 MESES, qual(is) foi(ram) o(s) motivo(s) de sua ida ao dentista? - Ortodontia ou uso de aparelhos
+
+CATEGORIA:
+0 - Não
+1 - Sim
+-1 - Pulo
+-2 - Abandono
+-9 - Sem resposta
+
+TIPO:
+Num
+
+TAMANHO:
+8.0
+
+OBSERVAÇÕES:
+nan
+
+====================
+NOME:
+B1000906
+
+DESCRIÇÃO:
+NOS ÚLTIMOS 12 MESES, qual(is) foi(ram) o(s) motivo(s) de sua ida ao dentista? - Fratura ou quebra de dente
+
+CATEGORIA:
+0 - Não
+1 - Sim
+-1 - Pulo
+-2 - Abandono
+-9 - Sem resposta
+
+TIPO:
+Num
+
+TAMANHO:
+8.0
+
+OBSERVAÇÕES:
+nan
+
+====================
+NOME:
+B1000907
+
+DESCRIÇÃO:
+NOS ÚLTIMOS 12 MESES, qual(is) foi(ram) o(s) motivo(s) de sua ida ao dentista? - Outros
+
+CATEGORIA:
+0 - Não
+1 - Sim
+-1 - Pulo
+-2 - Abandono
+-9 - Sem resposta
+
+TIPO:
+Num
+
+TAMANHO:
+8.0
+
+OBSERVAÇÕES:
+nan
+
+====================
+NOME:
+B1000908
+
+DESCRIÇÃO:
+NOS ÚLTIMOS 12 MESES, qual(is) foi(ram) o(s) motivo(s) de sua ida ao dentista? - Não sei / não lembro
+
+CATEGORIA:
+0 - Não
+1 - Sim
+-1 - Pulo
+-2 - Abandono
+-9 - Sem resposta
+
+TIPO:
+Num
+
+TAMANHO:
+8.0
+
+OBSERVAÇÕES:
+nan
+
+====================
+NOME:
+B10010
+
+DESCRIÇÃO:
+Você já recebeu alguma orientação de um dentista ou outro profissional de saúde, sobre a forma correta de fazer a sua higiene bucal?
+
+CATEGORIA:
+1 - Sim
+2 - Não
+3 - Não sei / não me lembro
+-2 - Abandono
+-9 - Sem resposta
+
+TIPO:
+Num
+
+TAMANHO:
+8.0
+
+OBSERVAÇÕES:
+nan
+
+====================
+NOME:
+B10011
+
+DESCRIÇÃO:
+NOS ÚLTIMOS 12 MESES, você faltou algum dia aula por falta de absorvente ou outro item de higiene para absorver o fluxo menstrual?
+
+CATEGORIA:
+1 - Sim
+2 - Não
+3 - Não menstruo
+-1 - Pulo
+-2 - Abandono
+-9 - Sem resposta
+
+TIPO:
+Num
+
+TAMANHO:
+8.0
+
+OBSERVAÇÕES:
+nan
+
+====================
+NOME:
+B09006A1
+
+DESCRIÇÃO:
+NOS ÚLTIMOS 30 DIAS, com que frequência você usou cinto de segurança enquanto andava como passageiro(a) NO BANCO DA FRENTE de carro/automóvel, van ou táxi?
+
+CATEGORIA:
+1 - Não andei no banco da frente nos últimos 30 dias
+2 - Nunca uso cinto de segurança
+3 - Raramente
+4 - Às vezes
+5 - Na maioria das vezes
+6 - Sempre
+-2 - Abandono
+-9 - Sem resposta
+
+TIPO:
+Num
+
+TAMANHO:
+8.0
+
+OBSERVAÇÕES:
+nan
+
+====================
+NOME:
+B09006A2
+
+DESCRIÇÃO:
+NOS ÚLTIMOS 30 DIAS, com que frequência você usou cinto de segurança enquanto andava como passageiro(a) NO BANCO DE TRÁS de carro/automóvel, van ou táxi?
+
+CATEGORIA:
+1 - Não andei no banco de trás nos últimos 30 dias
+2 - Nunca uso cinto de segurança
+3 - Raramente
+4 - Às vezes
+5 - Na maioria das vezes
+6 - Sempre
+-2 - Abandono
+-9 - Sem resposta
+
+TIPO:
+Num
+
+TAMANHO:
+8.0
+
+OBSERVAÇÕES:
+nan
+
+====================
+NOME:
+B09007A
+
+DESCRIÇÃO:
+NOS ÚLTIMOS 30 DIAS, com que frequência você usou capacete ao andar de motocicleta/moto?
+
+CATEGORIA:
+1 - Não andei de motocicleta/moto nos últimos 30 dias
+2 - Nunca uso capacete
+3 - Raramente
+4 - Às vezes
+5 - Na maioria das vezes
+6 - Sempre
+-2 - Abandono
+-9 - Sem resposta
+
+TIPO:
+Num
+
+TAMANHO:
+8.0
+
+OBSERVAÇÕES:
+nan
+
+====================
+NOME:
+B09008
+
+DESCRIÇÃO:
+NOS ÚLTIMOS 30 DIAS, quantas vezes você dirigiu um veículo motorizado de transporte (carro, motocicleta/moto, voadeira, barco)?
+
+CATEGORIA:
+1 - Nenhuma vez nos últimos 30 dias
+2 - 1 vez
+3 - 2 ou 3 vezes
+4 - 4 ou 5 vezes
+5 - 6 ou mais vezes
+-2 - Abandono
+-9 - Sem resposta
+
+TIPO:
+Num
+
+TAMANHO:
+8.0
+
+OBSERVAÇÕES:
+nan
+
+====================
+NOME:
+B09009
+
+DESCRIÇÃO:
+NOS ÚLTIMOS 30 DIAS, quantas vezes você andou em carro ou outro veículo motorizado dirigido por alguém que tinha consumido alguma bebida alcoólica?
+
+CATEGORIA:
+1 - Nenhuma vez nos últimos 30 dias
+2 - 1 vez
+3 - 2 ou 3 vezes
+4 - 4 ou 5 vezes
+5 - 6 ou mais vezes
+-2 - Abandono
+-9 - Sem resposta
+
+TIPO:
+Num
+
+TAMANHO:
+8.0
+
+OBSERVAÇÕES:
+nan
+
+====================
+NOME:
+B09019
+
+DESCRIÇÃO:
+NOS ÚLTIMOS 30 DIAS, quantas vezes você andou em carro ou outro veículo motorizado dirigido por alguém que usou o celular enquanto dirigia?
+
+CATEGORIA:
+1 - Nenhuma vez nos últimos 30 dias
+2 - 1 vez
+3 - 2 ou 3 vezes
+4 - 4 ou 5 vezes
+5 - 6 ou mais vezes
+-2 - Abandono
+-9 - Sem resposta
+
+TIPO:
+Num
+
+TAMANHO:
+8.0
+
+OBSERVAÇÕES:
+nan
+
+====================
+NOME:
 B09001
 
 DESCRIÇÃO:
@@ -2160,6 +4319,79 @@ NOS ÚLTIMOS 12 MESES, você sofreu algum acidente ou agressão?
 CATEGORIA:
 1 - Sim
 2 - Não
+-2 - Abandono
+-9 - Sem resposta
+
+TIPO:
+Num
+
+TAMANHO:
+8.0
+
+OBSERVAÇÕES:
+nan
+
+====================
+NOME:
+B09012A2
+
+DESCRIÇÃO:
+Algum desse(s) acidente(s) ou agressão(ões) que você sofreu o(a) impediu de realizar atividades habituais (ir para a escola, trabalhar, realizar afazeres domésticos etc.)?
+
+CATEGORIA:
+1 - Sim
+2 - Não
+-1 - Pulo
+-2 - Abandono
+-9 - Sem resposta
+
+TIPO:
+Num
+
+TAMANHO:
+8.0
+
+OBSERVAÇÕES:
+nan
+
+====================
+NOME:
+B09012A3
+
+DESCRIÇÃO:
+Você teve que procurar algum serviço de saúde (Pronto-socorro, emergência ou UPA, hospital, farmácia) em razão deste acidente ou agressão?
+
+CATEGORIA:
+1 - Sim
+2 - Não
+-1 - Pulo
+-2 - Abandono
+-9 - Sem resposta
+
+TIPO:
+Num
+
+TAMANHO:
+8.0
+
+OBSERVAÇÕES:
+nan
+
+====================
+NOME:
+B09013B
+
+DESCRIÇÃO:
+Qual foi o ferimento ou a lesão MAIS GRAVE que você sofreu nesse acidente ou agressão?
+
+CATEGORIA:
+1 - Osso quebrado ou junta deslocada
+2 - Corte ou perfuração
+3 - Pancada ou outra lesão na cabeça ou pescoço
+4 - Ferimento à bala (arma de fogo)
+5 - Queimadura
+6 - Outra lesão ou machucado
+-1 - Pulo
 -2 - Abandono
 -9 - Sem resposta
 
@@ -2894,6 +5126,29 @@ nan
 
 ====================
 NOME:
+B13004B
+
+DESCRIÇÃO:
+Você foi atendido NA ÚLTIMA VEZ que procurou alguma Unidade Básica de Saúde (Centro ou Posto de saúde ou Unidade de Saúde da Família/PSF)?
+
+CATEGORIA:
+1 - Sim
+2 - Não
+-1 - Pulo
+-2 - Abandono
+-9 - Sem resposta
+
+TIPO:
+Num
+
+TAMANHO:
+8.0
+
+OBSERVAÇÕES:
+nan
+
+====================
+NOME:
 B13007A
 
 DESCRIÇÃO:
@@ -2913,6 +5168,109 @@ CATEGORIA:
 11 - Solicitação de atestado médico
 12 - Doença
 13 - Outro motivo
+-1 - Pulo
+-2 - Abandono
+-9 - Sem resposta
+
+TIPO:
+Num
+
+TAMANHO:
+8.0
+
+OBSERVAÇÕES:
+nan
+
+====================
+NOME:
+B13009A
+
+DESCRIÇÃO:
+Você foi vacinado(a) contra o vírus HPV?
+
+CATEGORIA:
+1 - Sim
+2 - Não
+3 - Não sei
+-2 - Abandono
+-9 - Sem resposta
+
+TIPO:
+Num
+
+TAMANHO:
+8.0
+
+OBSERVAÇÕES:
+nan
+
+====================
+NOME:
+B13012
+
+DESCRIÇÃO:
+Por que você não foi vacinado(a) contra o vírus HPV?
+
+CATEGORIA:
+1 - Não sabia que tinha que tomar
+2 - A unidade ou serviço é longe ou tive dificuldade para chegar lá
+3 - Medo de reação à vacina
+4 - Não sei para que serve
+5 - Não acredito que a vacina tenha efeito
+6 - Minha mãe, pai ou responsável não quis
+7 - Outro motivo
+-1 - Pulo
+-2 - Abandono
+-9 - Sem resposta
+
+TIPO:
+Num
+
+TAMANHO:
+8.0
+
+OBSERVAÇÕES:
+nan
+
+====================
+NOME:
+B13013
+
+DESCRIÇÃO:
+Você foi vacinado(a) contra a COVID?
+
+CATEGORIA:
+1 - Sim
+2 - Não
+3 - Não sei
+-2 - Abandono
+-9 - Sem resposta
+
+TIPO:
+Num
+
+TAMANHO:
+8.0
+
+OBSERVAÇÕES:
+nan
+
+====================
+NOME:
+B13014
+
+DESCRIÇÃO:
+Por que você não foi vacinado(a) contra a COVID?
+
+CATEGORIA:
+1 - Já tive COVID e não preciso me vacinar
+2 - Não sabia que tinha que tomar / Não sabia que estava disponível para minha idade
+3 - A unidade ou serviço de saúde é longe ou tive dificuldade para chegar lá
+4 - Medo de reação à vacina
+5 - Não sei para que serve
+6 - Não acredito que a vacina tenha efeito / Não acho necessário
+7 - Minha mãe, pai ou responsável não quis
+8 - Outro motivo
 -1 - Pulo
 -2 - Abandono
 -9 - Sem resposta
@@ -2989,6 +5347,76 @@ CATEGORIA:
 3 - Estou tentando ganhar peso
 4 - Estou tentando manter o mesmo peso
 -2 - Abandono
+-9 - Sem resposta
+
+TIPO:
+Num
+
+TAMANHO:
+8.0
+
+OBSERVAÇÕES:
+nan
+
+====================
+NOME:
+DEP_ADMIN
+
+DESCRIÇÃO:
+Dependência Administrativa
+
+CATEGORIA:
+1 - Pública
+2 - Privada
+
+TIPO:
+Num
+
+TAMANHO:
+8.0
+
+OBSERVAÇÕES:
+nan
+
+====================
+NOME:
+E01P02A
+
+DESCRIÇÃO:
+Qual é o TOTAL de alunos(as) matriculados(as) na escola?
+
+CATEGORIA:
+1 - Até 50 alunos(as)
+2 - De 51 a 100
+3 - De 101 a 200
+4 - De 201 a 500
+5 - De 501 a 1.000
+6 - Mais de 1.000
+-9 - Sem resposta
+
+TIPO:
+Num
+
+TAMANHO:
+8.0
+
+OBSERVAÇÕES:
+nan
+
+====================
+NOME:
+E01P01
+
+DESCRIÇÃO:
+Qual a faixa de valor da mensalidade do 9º ano na escola? (se não houver 9º ano, considerar 1º ano do Ensino Médio)
+
+CATEGORIA:
+1 - Não tem mensalidade
+2 - Até R$ 706,00
+3 - Mais de R$ 706,00 até R$ 1 412,00
+4 - Mais de R$ 1 412,00 até R$ 2 824,00
+5 - Mais de R$ 2 824,00
+-1 - Pulo
 -9 - Sem resposta
 
 TIPO:

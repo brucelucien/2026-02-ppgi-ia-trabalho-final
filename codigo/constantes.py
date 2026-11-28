@@ -1,6 +1,6 @@
 ENDERECO_DATASET_PENSE = "../dados/brutos/PENSE2024_MICRODADOS.csv"
 ENDERECO_DICIONARIO_MICRODADOS_PENSE = "../documentacao/pense_2024_documentacao/Dicionário Microdados PeNSE2024.xlsx"
-
+DIRETORIO_SAIDA_DADOS = "../dados/em_processamento/"
 ENDERECO_GERACAO_RESUMO_SIGNIFICADO_VARIAVEIS = '../dados/em_processamento/resumo_significado_variaveis.txt'
 ENDERECO_GERACAO_RESUMO_SIGNIFICADO_VARIAVEIS_DEPENDENTES = '../dados/em_processamento/resumo_significado_variaveis_dependentes.txt'
 ENDERECO_GERACAO_RESUMO_SIGNIFICADO_VARIAVEIS_INDEPENDENTES = '../dados/em_processamento/resumo_significado_variaveis_independentes.txt'
@@ -19,14 +19,20 @@ NUMERO_CLASSES_POR_VARIAVEL_DEPENDENTE = {
     "B12008": 6,
     "B12009": 3
 }
+VARIAVEIS_INDEPENDENTES_ESCOLA = [
+    "ESCOLA",
+    "ESTRATO_EXP", #estrato de expansão da escola para sabaer a qual estrato o aluno está vinculado
+    "REGIAO",
+    "CAPITAL",
+    "UF",    
+    "ANO_TURMA",
+    "DEP_ADMIN", #tipo de escola (pública ou privada)
+    "E01P02A",#Número de alunos da escola
+    "E01P01" #valor ad mensalidade
+]
 
 VARIAVEIS_INDEPENDENTES = [
-   "B01001A",
-   "REGIAO",
-   "CAPITAL",
-    "UF",
-    "ESCOLA",
-    "ANO_TURMA",
+   "B01001A",   
     "IDADE_AGREG",
     "B01002",
     "B01021B",
@@ -241,15 +247,8 @@ VARIAVEIS_INDEPENDENTES = [
     "B13014",
     "B11007",
     "B11001A",
-    "B11002",
-    "B16001A01",
-    "B16001A02",
-    "B16001A03",
-    "B16001A04",
-    "B16001A05",
-    "B16001A06",
-    "B16001A07",
-    "B16001A08"
+    "B11002"
+    
 
 ]
 

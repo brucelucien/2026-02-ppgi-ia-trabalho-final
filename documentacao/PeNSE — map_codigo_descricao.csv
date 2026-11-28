@@ -242,3 +242,6 @@ B16001A05;Opinião sobre o questionário: interessante
 B16001A06;Opinião sobre o questionário: informativo
 B16001A07;Opinião sobre o questionário: cansativo
 B16001A08;Opinião sobre o questionário: constrangedor
+DEP_ADMIN;Indicador de escola pública ou privada
+E01P02A;Total de alunos da escola
+E01P01;Faixa de valor da mensalidade (9o ano)
