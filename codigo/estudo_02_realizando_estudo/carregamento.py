@@ -27,3 +27,10 @@ class Carregamento:
             header=0,
             sep=";",
         )
+
+    def carregar_componentes_variancia():
+        return pd.read_csv(
+            Constantes.ENDERECO_TABELA_COMPONENTES_ANALISE,
+            header=0,
+            sep=";",
+        )
