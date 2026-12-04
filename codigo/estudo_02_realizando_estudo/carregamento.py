@@ -11,8 +11,26 @@ class Carregamento:
         return pd.read_excel(Constantes.ENDERECO_PENSE_MICRODADOS)
 
     def carregar_variaveis_categorias():
-        df = pd.read_csv(Constantes.ENDERECO_TABELA_DESCRICAO_CATEORIAS, header=0, sep=";")
-        return df[df['CONSIDERAR_COMO_VARIAVEL_CATEGORICA'] == True]
+        df = pd.read_csv(
+            Constantes.ENDERECO_TABELA_DESCRICAO_CATEORIAS, header=0, sep=";"
+        )
+        return df[df["CONSIDERAR_COMO_VARIAVEL_CATEGORICA"] == True]
 
     def carregar_variaveis_detalhamento():
-        return pd.read_csv(Constantes.ENDERECO_TABELA_DESCRICAO_VARIAVEIS, header=0, sep=";")
+        return pd.read_csv(
+            Constantes.ENDERECO_TABELA_DESCRICAO_VARIAVEIS, header=0, sep=";"
+        )
+
+    def carregar_dataset_pense_convertido():
+        return pd.read_csv(
+            Constantes.ENDERECO_PENSE_DATASET_CONVERTIDO_PARA_COMPONENTES_POR_TEMA,
+            header=0,
+            sep=";",
+        )
+
+    def carregar_componentes_variancia():
+        return pd.read_csv(
+            Constantes.ENDERECO_TABELA_COMPONENTES_ANALISE,
+            header=0,
+            sep=";",
+        )

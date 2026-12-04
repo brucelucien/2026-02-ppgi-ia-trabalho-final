@@ -4,13 +4,13 @@
 NOME:
 B12004
 
-DESCRIÇÃO:
-NOS ÚLTIMOS 30 DIAS, com que frequência você se sentiu muito preocupado com as coisas comuns do seu dia a dia como atividades da escola, competições esportivas, tarefas de casa, etc.?
+DESCRIï¿½ï¿½O:
+NOS ï¿½LTIMOS 30 DIAS, com que frequï¿½ncia vocï¿½ se sentiu muito preocupado com as coisas comuns do seu dia a dia como atividades da escola, competiï¿½ï¿½es esportivas, tarefas de casa, etc.?
 
 CATEGORIA:
 1 - Nunca
 2 - Raramente
-3 - Às vezes
+3 - ï¿½s vezes
 4 - Na maioria das vezes
 5 - Sempre
 -2 - Abandono
@@ -22,20 +22,20 @@ Num
 TAMANHO:
 8.0
 
-OBSERVAÇÕES:
+OBSERVAï¿½ï¿½ES:
 nan
 
 ====================
 NOME:
 B12005
 
-DESCRIÇÃO:
-NOS ÚLTIMOS 30 DIAS, com que frequência você se sentiu triste?
+DESCRIï¿½ï¿½O:
+NOS ï¿½LTIMOS 30 DIAS, com que frequï¿½ncia vocï¿½ se sentiu triste?
 
 CATEGORIA:
 1 - Nunca
 2 - Raramente
-3 - Às vezes
+3 - ï¿½s vezes
 4 - Na maioria das vezes
 5 - Sempre
 -2 - Abandono
@@ -47,20 +47,20 @@ Num
 TAMANHO:
 8.0
 
-OBSERVAÇÕES:
+OBSERVAï¿½ï¿½ES:
 nan
 
 ====================
 NOME:
 B12006
 
-DESCRIÇÃO:
-NOS ÚLTIMOS 30 DIAS, com que frequência você sentiu que ninguém se preocupa com você?
+DESCRIï¿½ï¿½O:
+NOS ï¿½LTIMOS 30 DIAS, com que frequï¿½ncia vocï¿½ sentiu que ninguï¿½m se preocupa com vocï¿½?
 
 CATEGORIA:
 1 - Nunca
 2 - Raramente
-3 - Às vezes
+3 - ï¿½s vezes
 4 - Na maioria das vezes
 5 - Sempre
 -2 - Abandono
@@ -72,20 +72,20 @@ Num
 TAMANHO:
 8.0
 
-OBSERVAÇÕES:
+OBSERVAï¿½ï¿½ES:
 nan
 
 ====================
 NOME:
 B12007
 
-DESCRIÇÃO:
-NOS ÚLTIMOS 30 DIAS, com que frequência você se sentiu irritado(a), nervoso(a) ou mal-humorado(a) por qualquer coisa?
+DESCRIï¿½ï¿½O:
+NOS ï¿½LTIMOS 30 DIAS, com que frequï¿½ncia vocï¿½ se sentiu irritado(a), nervoso(a) ou mal-humorado(a) por qualquer coisa?
 
 CATEGORIA:
 1 - Nunca
 2 - Raramente
-3 - Às vezes
+3 - ï¿½s vezes
 4 - Na maioria das vezes
 5 - Sempre
 -2 - Abandono
@@ -97,23 +97,23 @@ Num
 TAMANHO:
 8.0
 
-OBSERVAÇÕES:
+OBSERVAï¿½ï¿½ES:
 nan
 
 ====================
 NOME:
 B12008
 
-DESCRIÇÃO:
-NOS ÚLTIMOS 30 DIAS, com que frequência você sentiu que a vida não vale a pena ser vivida?
+DESCRIï¿½ï¿½O:
+NOS ï¿½LTIMOS 30 DIAS, com que frequï¿½ncia vocï¿½ sentiu que a vida nï¿½o vale a pena ser vivida?
 
 CATEGORIA:
 1 - Nunca
 2 - Raramente
-3 - Às vezes
+3 - ï¿½s vezes
 4 - Na maioria das vezes
 5 - Sempre
--2 - Abandono
+-2 - 9Abandono
 -9 - Sem resposta
 
 TIPO:
@@ -122,19 +122,19 @@ Num
 TAMANHO:
 8.0
 
-OBSERVAÇÕES:
+OBSERVAï¿½ï¿½ES:
 nan
 
 ====================
 NOME:
 B12009
 
-DESCRIÇÃO:
-NOS ÚLTIMOS 12 MESES, alguma vez você sentiu vontade de se machucar de propósito?
+DESCRIï¿½ï¿½O:
+NOS ï¿½LTIMOS 12 MESES, alguma vez vocï¿½ sentiu vontade de se machucar de propï¿½sito?
 
 CATEGORIA:
 1 - Sim
-2 - Não
+2 - Nï¿½o
 -2 - Abandono
 -9 - Sem resposta
 
@@ -144,5 +144,5 @@ Num
 TAMANHO:
 8.0
 
-OBSERVAÇÕES:
+OBSERVAï¿½ï¿½ES:
 nan
