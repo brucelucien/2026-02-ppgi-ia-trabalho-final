@@ -6,3 +6,4 @@ class Constantes:
     ENDERECO_TABELA_DESCRICAO_CATEORIAS = '../../dados/em_processamento/variaveis_categorias.csv'
     ENDERECO_TABELA_COMPONENTES_ANALISE = '../../dados/em_processamento/componentes_analise.csv'
     ENDERECO_PENSE_DATASET_CONVERTIDO_PARA_COMPONENTES_POR_TEMA = '../../dados/em_processamento/PENSE2024_MICRODADOS_CONVERTIDO_PARA_COMPONENTES_POR_TEMA.csv'
+    REGRAS_ARVORE_DECISAO = '../../dados/analises/regras_arvore.csv'
