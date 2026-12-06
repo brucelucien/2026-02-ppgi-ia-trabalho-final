@@ -1,5 +1,6 @@
 import pandas as pd
 import re
+from constantes import Constantes
 #  Carregar o dataset normalizado
 CAMINHO_MAP = "../../documentacao/PeNSE — map_codigo_descricao.csv"
 class Util:
@@ -44,6 +45,7 @@ class Util:
      mapa = Util.carregar_mapa_codigos()
      for coluna in colunas:
           if coluna in df.columns:
+              df[coluna] = df[coluna].apply(lambda x: Util.interpretar_regra_com_categorias(x))
               df[coluna] = df[coluna].apply(lambda x: Util.substituir_codigos(x, mapa))
 
      return df
@@ -60,4 +62,92 @@ class Util:
         codigo = match.group(1)
         return mapa.get(codigo, codigo)  # substitui se encontrar, mantém se não
     return padrao.sub(replacer, str(texto))
-      
+
+
+  @staticmethod
+  def interpretar_regra_com_categorias(regra: str) -> str:
+      """
+      Interpreta uma regra gerada pela árvore de decisão, substituindo os valores
+      de categoria pelo nome correspondente encontrado no arquivo de categorias.
+
+      Exemplo de entrada:
+          "B06001A = sim E B07009 ≠ sim E B04011B06 ≠ SALTO E B08015 ≠ SALTO E B01010A ≠ 2"
+
+      Parâmetros:
+          regra              : string contendo a regra a ser interpretada
+          caminho_categorias : caminho para o arquivo com colunas VARIAVEL
+
+      Retorno:
+          string com os valores de categoria substituídos pelos nomes correspondentes
+      """
+
+      # --- 1. Carregar tabela de categorias ---
+      df_cat = pd.read_excel(Constantes.ENDERECO_TABELA_DESCRICAO_CATEGORIAS, dtype=str)
+
+      # Normalizar colunas: strip e upper para evitar problemas de espaço/case
+      df_cat.columns = df_cat.columns.str.strip().str.upper()
+      df_cat["VARIAVEL"]        = df_cat["VARIAVEL"].str.strip().str.upper()
+      df_cat["VALOR_CATEGORIA"] = df_cat["VALOR_CATEGORIA"].str.strip().str.upper()
+      df_cat["CATEGORIA"]       = df_cat["CATEGORIA"].str.strip()
+
+      # Montar dicionário de lookup: (VARIAVEL, VALOR_CATEGORIA) → CATEGORIA
+      lookup = {
+          (row["VARIAVEL"], row["VALOR_CATEGORIA"]): row["CATEGORIA"]
+          for _, row in df_cat.iterrows()
+      }
+
+      # --- 2. Padrão para capturar cada condição da regra ---
+      # Captura: <VARIAVEL> <OPERADOR> <VALOR>
+      # Operadores aceitos: =, ≠, <=, >=, <, >
+      padrao = re.compile(
+          r'([A-Za-z][A-Za-z0-9]+)'   # código da variável  (ex: B06001A)
+          r'\s*'
+          r'(≠|<=|>=|=|<|>)'          # operador comparativo
+          r'\s*'
+          r'([^\sEe≠=<>]+)',           # valor da categoria (tudo até espaço ou operador)
+          re.IGNORECASE
+      )
+
+      def substituir_condicao(match):
+          variavel = match.group(1).strip().upper()
+          operador = match.group(2).strip()
+          valor    = match.group(3).strip().upper()
+
+          # Buscar descrição da categoria no lookup
+          descricao = lookup.get((variavel, valor))
+
+          if descricao:
+              return f"{match.group(1)} {operador} {descricao}"
+          else:
+              # Sem correspondência: mantém o valor original
+              return match.group(0)
+
+      # --- 3. Aplicar substituição na regra ---
+      regra_interpretada = padrao.sub(substituir_condicao, regra)
+
+      return regra_interpretada
+
+
+  # ── Versão para aplicar em um DataFrame inteiro (coluna de regras) ──────────
+  @staticmethod
+  def interpretar_coluna_regras(df: pd.DataFrame,
+                                coluna: str,
+                                caminho_categorias: str) -> pd.DataFrame:
+      """
+      Aplica interpretar_regra_com_categorias em cada linha de uma coluna
+      de regras de um DataFrame.
+
+      Parâmetros:
+          df                 : DataFrame contendo a coluna de regras
+          coluna             : nome da coluna com as regras
+          caminho_categorias : caminho para o arquivo de categorias
+
+      Retorno:
+          DataFrame com a coluna substituída pelas regras interpretadas
+      """
+      df = df.copy()
+      df[coluna] = df[coluna].apply(
+          lambda regra: Util.interpretar_regra_com_categorias(regra)
+          if pd.notna(regra) else regra
+      )
+      return df 
