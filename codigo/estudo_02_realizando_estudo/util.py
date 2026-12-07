@@ -1,6 +1,7 @@
 import pandas as pd
 import re
 from constantes import Constantes
+from carregamento import Carregamento
 #  Carregar o dataset normalizado
 CAMINHO_MAP = "../../documentacao/PeNSE — map_codigo_descricao.csv"
 class Util:
@@ -42,7 +43,10 @@ class Util:
      """ Converte códigos de variáveis encontrados dentro de strings (regras da árvore)
       para suas descrições correspondentes, preservando o restante do texto.
       """
-     df_cat = pd.read_excel(Constantes.ENDERECO_TABELA_DESCRICAO_CATEGORIAS, dtype=str)
+     df_cat =  pd.read_csv(Constantes.ENDERECO_TABELA_DESCRICAO_CATEORIAS,
+                 sep=";", dtype=str)
+     df_cat = df_cat.astype(str)
+
      mapa = Util.carregar_mapa_codigos()
      df = Util.interpretar_coluna_regras(df, "regra", df_cat)
 
@@ -148,7 +152,7 @@ class Util:
           DataFrame com a coluna substituída pelas regras interpretadas
       """
       df = df.copy()
-      df[coluna] = df[coluna].apply(
+      df[coluna] = df[coluna].astype(str).str.apply(
           lambda regra: Util.interpretar_regra_com_categorias(regra, df_cat)
           if pd.notna(regra) else regra
       )
