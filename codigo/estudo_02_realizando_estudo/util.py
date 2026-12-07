@@ -42,10 +42,13 @@ class Util:
      """ Converte códigos de variáveis encontrados dentro de strings (regras da árvore)
       para suas descrições correspondentes, preservando o restante do texto.
       """
+     df_cat = pd.read_excel(Constantes.ENDERECO_TABELA_DESCRICAO_CATEGORIAS, dtype=str)
      mapa = Util.carregar_mapa_codigos()
+     df = Util.interpretar_coluna_regras(df, "regra", df_cat)
+
      for coluna in colunas:
           if coluna in df.columns:
-              df[coluna] = df[coluna].apply(lambda x: Util.interpretar_regra_com_categorias(x))
+              #df[coluna] = df[coluna].apply(lambda x: Util.interpretar_regra_com_categorias(x))
               df[coluna] = df[coluna].apply(lambda x: Util.substituir_codigos(x, mapa))
 
      return df
@@ -65,7 +68,7 @@ class Util:
 
 
   @staticmethod
-  def interpretar_regra_com_categorias(regra: str) -> str:
+  def interpretar_regra_com_categorias(regra: str, df_cat: pd.DataFrame) -> str:
       """
       Interpreta uma regra gerada pela árvore de decisão, substituindo os valores
       de categoria pelo nome correspondente encontrado no arquivo de categorias.
@@ -75,14 +78,14 @@ class Util:
 
       Parâmetros:
           regra              : string contendo a regra a ser interpretada
-          caminho_categorias : caminho para o arquivo com colunas VARIAVEL
+          df_cat             : DataFrame contendo as descrições das categorias
 
       Retorno:
           string com os valores de categoria substituídos pelos nomes correspondentes
       """
 
       # --- 1. Carregar tabela de categorias ---
-      df_cat = pd.read_excel(Constantes.ENDERECO_TABELA_DESCRICAO_CATEGORIAS, dtype=str)
+ 
 
       # Normalizar colunas: strip e upper para evitar problemas de espaço/case
       df_cat.columns = df_cat.columns.str.strip().str.upper()
@@ -131,8 +134,7 @@ class Util:
   # ── Versão para aplicar em um DataFrame inteiro (coluna de regras) ──────────
   @staticmethod
   def interpretar_coluna_regras(df: pd.DataFrame,
-                                coluna: str,
-                                caminho_categorias: str) -> pd.DataFrame:
+                                coluna: str, df_cat: pd.DataFrame) -> pd.DataFrame:
       """
       Aplica interpretar_regra_com_categorias em cada linha de uma coluna
       de regras de um DataFrame.
@@ -140,14 +142,14 @@ class Util:
       Parâmetros:
           df                 : DataFrame contendo a coluna de regras
           coluna             : nome da coluna com as regras
-          caminho_categorias : caminho para o arquivo de categorias
+          df_cat             : DataFrame contendo as descrições das categorias
 
       Retorno:
           DataFrame com a coluna substituída pelas regras interpretadas
       """
       df = df.copy()
       df[coluna] = df[coluna].apply(
-          lambda regra: Util.interpretar_regra_com_categorias(regra)
+          lambda regra: Util.interpretar_regra_com_categorias(regra, df_cat)
           if pd.notna(regra) else regra
       )
       return df 
