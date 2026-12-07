@@ -1,11 +1,18 @@
 import pandas as pd
 from constantes import Constantes
+from filtros_uteis import FiltrosUteis
 
 
 class Carregamento:
 
-    def carregar_dataset_pense():
+    def carregar_dataset_pense_brutos():
         return pd.read_csv(Constantes.ENDERECO_PENSE_DATASET, sep=",")
+
+    def carregar_dataset_pense_filtrados():
+        df = pd.read_csv(Constantes.ENDERECO_PENSE_DATASET, sep=",")
+        return FiltrosUteis.filtrar_somente_maiores_do_que_13_anos_matriculados_que_frequentam_a_escola(
+            df
+        )
 
     def carregar_microdados_pense():
         return pd.read_excel(Constantes.ENDERECO_PENSE_MICRODADOS)
